@@ -1,4 +1,4 @@
-#!/bin/bash
+`#!/bin/bash
 linetotal=$(wc -l uid.log)
 linecount=0
 linehead=0
@@ -20,4 +20,4 @@ do
 		done
 	fi
 done < 'uid.log'
-echo ${linearray[1]}``
+echo ${linearray[1]}`
